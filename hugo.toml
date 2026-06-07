@@ -1,0 +1,4 @@
+baseURL = 'https://IgnasValiukas.github.io/'
+languageCode = 'lt'
+title = 'Ignas Valiukas'
+theme = 'ananke'
